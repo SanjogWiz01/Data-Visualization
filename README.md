@@ -12,7 +12,7 @@ This repository contains Python scripts for data analysis using Pandas, Matplotl
   
 * Python 3.x 
 * Pandas
-* Matplotlib
+* Matplotlib 
 * Seaborn
 * Jupyter Notebook   
 
